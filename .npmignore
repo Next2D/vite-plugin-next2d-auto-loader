@@ -3,7 +3,7 @@ node_modules
 src
 .gitattributes
 .gitignore
-eslint.config.mjs
+.oxlintrc.json
 dist/interface
 SECURITY.md
 tsconfig.json
